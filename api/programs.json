@@ -1,0 +1,80 @@
+{
+  "universities": {
+    "amity": {
+      "name": "Amity University",
+      "location": {
+        "city": "Noida",
+        "state": "Uttar Pradesh",
+        "country": "India"
+      },
+      "stats": {
+        "students": 150000,
+        "faculty": 2000,
+        "courses": 150
+      },
+      "programs": [
+        {
+          "name": "Computer Science Engineering",
+          "level": "Undergraduate",
+          "duration": "4 years"
+        },
+        {
+          "name": "Mechanical Engineering",
+          "level": "Undergraduate",
+          "duration": "4 years"
+        },
+        {
+          "name": "Business Administration (MBA)",
+          "level": "Postgraduate",
+          "duration": "2 years"
+        },
+        {
+          "name": "Data Science",
+          "level": "Undergraduate",
+          "duration": "4 years"
+        }
+      ]
+    },
+    "lpu": {
+      "name": "Lovely Professional University",
+      "location": {
+        "city": "Phagwara",
+        "state": "Punjab",
+        "country": "India"
+      },
+      "stats": {
+        "students": 30000,
+        "faculty": 1500,
+        "courses": 200
+      },
+      "programs": [
+        {
+          "name": "Electronics & Communication Engineering",
+          "level": "Undergraduate",
+          "duration": "4 years"
+        },
+        {
+          "name": "Civil Engineering",
+          "level": "Undergraduate",
+          "duration": "4 years"
+        },
+        {
+          "name": "Master of Computer Applications (MCA)",
+          "level": "Postgraduate",
+          "duration": "2 years"
+        },
+        {
+          "name": "Artificial Intelligence",
+          "level": "Undergraduate",
+          "duration": "4 years"
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "lastUpdated": "2024-01-01T00:00:00.000Z",
+    "totalUniversities": 2,
+    "totalPrograms": 8
+  }
+}
+

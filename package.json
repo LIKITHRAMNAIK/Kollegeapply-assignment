@@ -1,0 +1,18 @@
+{
+  "name": "kolegeapply",
+  "version": "1.0.0",
+  "description": "University landing pages with lead form and Pipedream integration",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["university", "landing-page", "lead-form"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}
+

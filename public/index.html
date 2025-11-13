@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KolegeApply - Find Your Perfect University</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f8f9fa;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 4rem 0;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        /* Universities Grid */
+        .universities {
+            padding: 4rem 0;
+        }
+
+        .universities h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: #333;
+        }
+
+        .university-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .university-card {
+            background: white;
+            border-radius: 15px;
+            padding: 2.5rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .university-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+        }
+
+        .university-card.amity {
+            border-top: 5px solid #667eea;
+        }
+
+        .university-card.lpu {
+            border-top: 5px solid #ff6b35;
+        }
+
+        .university-card h3 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: #333;
+        }
+
+        .university-card.amity h3 {
+            color: #667eea;
+        }
+
+        .university-card.lpu h3 {
+            color: #ff6b35;
+        }
+
+        .university-info {
+            margin: 1.5rem 0;
+        }
+
+        .university-info p {
+            margin: 0.5rem 0;
+            color: #666;
+        }
+
+        .university-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+            margin: 1.5rem 0;
+            padding: 1rem;
+            background: #f8f9fa;
+            border-radius: 10px;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-item strong {
+            display: block;
+            font-size: 1.5rem;
+            color: #333;
+        }
+
+        .stat-item span {
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.75rem 2rem;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            margin-top: 1rem;
+        }
+
+        .btn-amity {
+            background: #667eea;
+            color: white;
+        }
+
+        .btn-amity:hover {
+            background: #5568d3;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-lpu {
+            background: #ff6b35;
+            color: white;
+        }
+
+        .btn-lpu:hover {
+            background: #ff5722;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(255, 107, 53, 0.4);
+        }
+
+        /* Features Section */
+        .features {
+            background: white;
+            padding: 4rem 0;
+        }
+
+        .features h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: #333;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .feature-card {
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .feature-card h3 {
+            font-size: 1.5rem;
+            margin: 1rem 0;
+            color: #667eea;
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Footer */
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .university-grid {
+                grid-template-columns: 1fr;
+            }
+
+            header h1 {
+                font-size: 2rem;
+            }
+
+            .hero h2 {
+                font-size: 1.5rem;
+            }
+
+            .university-stats {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <h1>🎓 KolegeApply</h1>
+            <p>Your Gateway to Premier Private Universities in India</p>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h2>Find Your Perfect University</h2>
+            <p>Explore top-ranked private universities offering world-class education, excellent placements, and state-of-the-art facilities</p>
+        </div>
+    </section>
+
+    <!-- Universities Section -->
+    <section class="universities">
+        <div class="container">
+            <h2>Featured Universities</h2>
+            <div class="university-grid">
+                <!-- Amity University Card -->
+                <div class="university-card amity">
+                    <h3>Amity University</h3>
+                    <div class="university-info">
+                        <p><strong>📍 Location:</strong> Noida, Uttar Pradesh</p>
+                        <p><strong>🏆 Accreditations:</strong> NAAC 'A++', UGC Recognized, NBA Accredited</p>
+                        <p><strong>📚 Established:</strong> 2005</p>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <strong>150K+</strong>
+                            <span>Students</span>
+                        </div>
+                        <div class="stat-item">
+                            <strong>2000+</strong>
+                            <span>Faculty</span>
+                        </div>
+                        <div class="stat-item">
+                            <strong>98%+</strong>
+                            <span>Placements</span>
+                        </div>
+                    </div>
+                    <p style="margin-top: 1rem; color: #666;">
+                        Amity University is a premier private university offering world-class education in engineering, technology, management, and liberal arts. With industry-aligned curriculum and strong placement records.
+                    </p>
+                    <a href="/lp-amity" class="btn btn-amity">Explore Amity University →</a>
+                </div>
+
+                <!-- LPU Card -->
+                <div class="university-card lpu">
+                    <h3>Lovely Professional University</h3>
+                    <div class="university-info">
+                        <p><strong>📍 Location:</strong> Phagwara, Punjab</p>
+                        <p><strong>🏆 Accreditations:</strong> NAAC 'A++', UGC Recognized, NBA Accredited</p>
+                        <p><strong>📚 Established:</strong> 2005</p>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <strong>30K+</strong>
+                            <span>Students</span>
+                        </div>
+                        <div class="stat-item">
+                            <strong>1500+</strong>
+                            <span>Faculty</span>
+                        </div>
+                        <div class="stat-item">
+                            <strong>96%+</strong>
+                            <span>Placements</span>
+                        </div>
+                    </div>
+                    <p style="margin-top: 1rem; color: #666;">
+                        Lovely Professional University (LPU) is dedicated to providing world-class education with a focus on practical learning, industry exposure, and innovation in engineering and technology.
+                    </p>
+                    <a href="/lp-lpu" class="btn btn-lpu">Explore LPU →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2>Why Choose Our Universities?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Industry Aligned</h3>
+                    <p>Curriculum designed in collaboration with industry leaders</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💼</div>
+                    <h3>Excellent Placements</h3>
+                    <p>95%+ placement rate with top recruiting companies</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🏛️</div>
+                    <h3>Modern Infrastructure</h3>
+                    <p>State-of-the-art facilities and smart classrooms</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">👨‍🏫</div>
+                    <h3>Expert Faculty</h3>
+                    <p>Experienced professors and industry experts</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌍</div>
+                    <h3>Global Exposure</h3>
+                    <p>International collaborations and exchange programs</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📜</div>
+                    <h3>Accredited Programs</h3>
+                    <p>NAAC, UGC, and NBA accredited courses</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 KolegeApply. All rights reserved.</p>
+            <p>Your trusted partner in higher education</p>
+        </div>
+    </footer>
+</body>
+</html>
+

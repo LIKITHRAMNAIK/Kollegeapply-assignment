@@ -1,0 +1,38 @@
+{
+  "university": "Lovely Professional University",
+  "courses": [
+    {
+      "course": "Electronics & Communication Engineering",
+      "duration": "4 years",
+      "fees": {
+        "tuition": "₹2,40,000",
+        "total": "₹2,40,000 - ₹2,90,000 per year"
+      }
+    },
+    {
+      "course": "Civil Engineering",
+      "duration": "4 years",
+      "fees": {
+        "tuition": "₹2,10,000",
+        "total": "₹2,10,000 - ₹2,60,000 per year"
+      }
+    },
+    {
+      "course": "Master of Computer Applications (MCA)",
+      "duration": "2 years",
+      "fees": {
+        "tuition": "₹2,60,000",
+        "total": "₹2,60,000 - ₹3,10,000 per year"
+      }
+    },
+    {
+      "course": "Artificial Intelligence",
+      "duration": "4 years",
+      "fees": {
+        "tuition": "₹3,00,000",
+        "total": "₹3,00,000 - ₹3,50,000 per year"
+      }
+    }
+  ]
+}
+

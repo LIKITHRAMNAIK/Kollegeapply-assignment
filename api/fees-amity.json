@@ -1,0 +1,38 @@
+{
+  "university": "Amity University",
+  "courses": [
+    {
+      "course": "Computer Science Engineering",
+      "duration": "4 years",
+      "fees": {
+        "tuition": "₹2,50,000",
+        "total": "₹2,50,000 - ₹3,00,000 per year"
+      }
+    },
+    {
+      "course": "Mechanical Engineering",
+      "duration": "4 years",
+      "fees": {
+        "tuition": "₹2,20,000",
+        "total": "₹2,20,000 - ₹2,70,000 per year"
+      }
+    },
+    {
+      "course": "Business Administration (MBA)",
+      "duration": "2 years",
+      "fees": {
+        "tuition": "₹3,50,000",
+        "total": "₹3,50,000 - ₹4,00,000 per year"
+      }
+    },
+    {
+      "course": "Data Science",
+      "duration": "4 years",
+      "fees": {
+        "tuition": "₹2,80,000",
+        "total": "₹2,80,000 - ₹3,30,000 per year"
+      }
+    }
+  ]
+}
+

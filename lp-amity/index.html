@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amity University - Leading Private University in India</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Amity University</h1>
+                <p>Excellence in Education Since 2005</p>
+            </div>
+            <nav class="nav">
+                <a href="#overview">Overview</a>
+                <a href="#courses">Courses</a>
+                <a href="#fees">Fees</a>
+                <a href="#placements">Placements</a>
+                <a href="#facilities">Facilities</a>
+                <a href="#apply" class="btn-primary">Apply Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Shape Your Future with Amity University</h1>
+                <p>Join 150,000+ students pursuing excellence in engineering, management, and technology</p>
+                <div class="hero-cta">
+                    <button class="btn-primary" onclick="openModal('feesModal')">Check Course-wise Fees</button>
+                    <button class="btn-secondary" onclick="downloadBrochure()">Download Brochure</button>
+                    <button class="btn-primary" onclick="scrollToForm()">Apply Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Overview Section -->
+    <section id="overview" class="section">
+        <div class="container">
+            <h2>University Overview</h2>
+            <div class="overview-grid">
+                <div class="overview-card">
+                    <h3>About Us</h3>
+                    <p>Amity University is a premier private university established in 2005, dedicated to providing world-class education in engineering, technology, management, and liberal arts. We are committed to nurturing innovation, creativity, and leadership in our students with a focus on industry-relevant curriculum.</p>
+                </div>
+                <div class="overview-card">
+                    <h3>Accreditations</h3>
+                    <ul>
+                        <li>NAAC 'A++' Grade Accredited</li>
+                        <li>UGC Recognized</li>
+                        <li>NBA Accredited Programs</li>
+                        <li>ISO 9001:2015 Certified</li>
+                        <li>QS World University Rankings</li>
+                    </ul>
+                </div>
+                <div class="overview-card">
+                    <h3>Why Choose Us</h3>
+                    <ul>
+                        <li>Industry-aligned curriculum</li>
+                        <li>Experienced faculty (2000+ members)</li>
+                        <li>State-of-the-art infrastructure</li>
+                        <li>Strong industry partnerships</li>
+                        <li>98%+ placement record</li>
+                        <li>Global exchange programs</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="section bg-light">
+        <div class="container">
+            <h2>Our Courses</h2>
+            <div class="courses-grid">
+                <div class="course-card">
+                    <h3>Computer Science Engineering</h3>
+                    <p>Duration: 4 years</p>
+                    <p>Learn cutting-edge technologies including AI, ML, Cloud Computing, Blockchain, and more.</p>
+                </div>
+                <div class="course-card">
+                    <h3>Mechanical Engineering</h3>
+                    <p>Duration: 4 years</p>
+                    <p>Master the fundamentals of mechanical systems, design, manufacturing, and automation.</p>
+                </div>
+                <div class="course-card">
+                    <h3>Business Administration (MBA)</h3>
+                    <p>Duration: 2 years</p>
+                    <p>Develop leadership skills and business acumen for the corporate world with specializations in Finance, Marketing, HR, and Operations.</p>
+                </div>
+                <div class="course-card">
+                    <h3>Data Science</h3>
+                    <p>Duration: 4 years</p>
+                    <p>Become an expert in data analytics, machine learning, big data technologies, and business intelligence.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fees Section -->
+    <section id="fees" class="section">
+        <div class="container">
+            <h2>Fee Structure</h2>
+            <p>Our fee structure is designed to be affordable while maintaining the highest quality of education.</p>
+            <button class="btn-primary" onclick="openModal('feesModal')">Check Course-wise Fees</button>
+        </div>
+    </section>
+
+    <!-- Placements Section -->
+    <section id="placements" class="section bg-light">
+        <div class="container">
+            <h2>Placements</h2>
+            <div class="placement-stats">
+                <div class="stat-card">
+                    <h3>98%+</h3>
+                    <p>Placement Rate</p>
+                </div>
+                <div class="stat-card">
+                    <h3>₹15 LPA</h3>
+                    <p>Average Package</p>
+                </div>
+                <div class="stat-card">
+                    <h3>₹55 LPA</h3>
+                    <p>Highest Package</p>
+                </div>
+                <div class="stat-card">
+                    <h3>500+</h3>
+                    <p>Recruiting Companies</p>
+                </div>
+            </div>
+            <div class="companies">
+                <h3>Top Recruiters</h3>
+                <div class="company-logos">
+                    <span>Microsoft</span>
+                    <span>Google</span>
+                    <span>Amazon</span>
+                    <span>TCS</span>
+                    <span>Infosys</span>
+                    <span>Wipro</span>
+                    <span>Accenture</span>
+                    <span>IBM</span>
+                    <span>Deloitte</span>
+                    <span>EY</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section id="facilities" class="section">
+        <div class="container">
+            <h2>Facilities</h2>
+            <div class="facilities-grid">
+                <div class="facility-card">
+                    <h3>🏛️ Modern Classrooms</h3>
+                    <p>Smart classrooms with audio-visual aids, interactive whiteboards, and digital learning systems.</p>
+                </div>
+                <div class="facility-card">
+                    <h3>🔬 Advanced Labs</h3>
+                    <p>Well-equipped laboratories for practical learning, research, and innovation projects.</p>
+                </div>
+                <div class="facility-card">
+                    <h3>📚 Central Library</h3>
+                    <p>Extensive collection of books, journals, e-resources, and digital databases.</p>
+                </div>
+                <div class="facility-card">
+                    <h3>🏋️ Sports Complex</h3>
+                    <p>State-of-the-art sports facilities including gymnasium, swimming pool, and courts.</p>
+                </div>
+                <div class="facility-card">
+                    <h3>🏠 Hostels</h3>
+                    <p>Comfortable accommodation with modern amenities, Wi-Fi, and 24/7 security.</p>
+                </div>
+                <div class="facility-card">
+                    <h3>🍽️ Cafeteria</h3>
+                    <p>Multi-cuisine food court serving healthy, hygienic, and delicious meals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lead Form Section -->
+    <section id="apply" class="section bg-light">
+        <div class="container">
+            <h2>Apply Now</h2>
+            <p>Fill out the form below and our admission team will contact you shortly.</p>
+            <form id="leadForm" class="lead-form">
+                <div class="form-group">
+                    <label for="fullName">Full Name *</label>
+                    <input type="text" id="fullName" name="fullName" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number (10-digit, India) *</label>
+                    <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" maxlength="10" required>
+                </div>
+                <div class="form-group">
+                    <label for="state">State *</label>
+                    <select id="state" name="state" required>
+                        <option value="">Select State</option>
+                        <option value="Andhra Pradesh">Andhra Pradesh</option>
+                        <option value="Arunachal Pradesh">Arunachal Pradesh</option>
+                        <option value="Assam">Assam</option>
+                        <option value="Bihar">Bihar</option>
+                        <option value="Chhattisgarh">Chhattisgarh</option>
+                        <option value="Goa">Goa</option>
+                        <option value="Gujarat">Gujarat</option>
+                        <option value="Haryana">Haryana</option>
+                        <option value="Himachal Pradesh">Himachal Pradesh</option>
+                        <option value="Jharkhand">Jharkhand</option>
+                        <option value="Karnataka">Karnataka</option>
+                        <option value="Kerala">Kerala</option>
+                        <option value="Madhya Pradesh">Madhya Pradesh</option>
+                        <option value="Maharashtra">Maharashtra</option>
+                        <option value="Manipur">Manipur</option>
+                        <option value="Meghalaya">Meghalaya</option>
+                        <option value="Mizoram">Mizoram</option>
+                        <option value="Nagaland">Nagaland</option>
+                        <option value="Odisha">Odisha</option>
+                        <option value="Punjab">Punjab</option>
+                        <option value="Rajasthan">Rajasthan</option>
+                        <option value="Sikkim">Sikkim</option>
+                        <option value="Tamil Nadu">Tamil Nadu</option>
+                        <option value="Telangana">Telangana</option>
+                        <option value="Tripura">Tripura</option>
+                        <option value="Uttar Pradesh">Uttar Pradesh</option>
+                        <option value="Uttarakhand">Uttarakhand</option>
+                        <option value="West Bengal">West Bengal</option>
+                        <option value="Delhi">Delhi</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="course">Course Interested *</label>
+                    <select id="course" name="course" required>
+                        <option value="">Select Course</option>
+                        <option value="Computer Science Engineering">Computer Science Engineering</option>
+                        <option value="Mechanical Engineering">Mechanical Engineering</option>
+                        <option value="Business Administration (MBA)">Business Administration (MBA)</option>
+                        <option value="Data Science">Data Science</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="intakeYear">Intake Year *</label>
+                    <select id="intakeYear" name="intakeYear" required>
+                        <option value="">Select Intake Year</option>
+                        <option value="2024">2024</option>
+                        <option value="2025">2025</option>
+                        <option value="2026">2026</option>
+                    </select>
+                </div>
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="consent" name="consent" required>
+                    <label for="consent">I consent to receive communications from Amity University *</label>
+                </div>
+                <button type="submit" class="btn-primary">Submit Application</button>
+            </form>
+            <div id="formMessage" class="form-message"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Amity University. All rights reserved.</p>
+            <p>Contact: admissions@amity.edu | +91-120-439-2000</p>
+        </div>
+    </footer>
+
+    <!-- Fees Modal -->
+    <div id="feesModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('feesModal')">&times;</span>
+            <h2>Course-wise Fees</h2>
+            <div id="feesContent" class="fees-content">
+                <p>Loading fees information...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+
